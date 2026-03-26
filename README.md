@@ -1,2 +1,113 @@
 # telegram-ai-sales-agent
-AI sales agent for Odoo via Telegram. Customers chat naturally, the bot handles the rest: catalog queries, stock checks, order creation and supplier procurement — fully automated with Gemini 2.5 Flash.
+**Conversational AI Sales Agent for Odoo via Telegram:** A fully autonomous bot that handles product inquiries, real-time stock checks, and end-to-end order processing — all through natural conversation.
+
+<img width="1338" height="469" alt="Captura de pantalla 2026-03-26 a las 16 05 32" src="https://github.com/user-attachments/assets/67750bca-9cb9-4504-bba7-2974c45843bc" />
+
+
+## Overview
+
+Stop losing sales to slow response times and manual order entry. This enterprise-grade automation connects **Telegram** directly to your **Odoo ERP**, powered by **Google Gemini 2.5 Flash**. Customers simply message your bot in natural language — the agent understands their intent, queries your live inventory, processes their order, and notifies your team. All in seconds, with zero human intervention.
+
+Unlike simple chatbots, this agent understands business context: it knows the difference between a product inquiry, a stock check, and a purchase order — and acts accordingly.
+
+---
+
+## Product Demo
+
+[Watch the video on YouTube](https://youtu.be/BRuHu4UFhHg?si=7uRd5lHMrWgqbbMn)
+
+---
+
+## Key Features
+
+* **Natural Language Order Processing:** Customers describe what they want in plain language. The agent extracts products, quantities, and intent with high accuracy — no forms, no menus.
+* **Conversational AI with Memory:** Powered by **Gemini 2.5 Flash** with session memory, the bot maintains context across a conversation so customers can ask follow-up questions naturally.
+* **Full Product Catalog Queries:** Customers can ask for the full catalog or inquire about specific products. The agent responds instantly with availability and stock levels.
+* **Real-Time Stock Validation:** Before confirming any order, the agent cross-references Odoo's live inventory to verify product availability per item.
+* **Intelligent CRM Logic:** Automatically identifies existing customers by Telegram ID or creates new contacts on the fly — with zero duplication in Odoo.
+* **Autonomous Procurement (Just-in-Time):** If stock is insufficient to fulfill an order, the agent automatically generates a **Purchase Order** to the preferred supplier, so no sale is ever lost.
+* **Smart Fuzzy Product Matching:** Converts natural language product descriptions (e.g., "espadas láser", "cascos mandalorianos") to the correct Odoo SKUs using a custom similarity algorithm — no rigid keyword matching required.
+* **Instant Team Notifications:** Real-time **Telegram alerts** to your sales team with full order details — customer name, products ordered, quantities, and original message — the moment a new order is placed.
+
+---
+
+## How It Works
+
+```
+Customer sends message via Telegram
+        ↓
+Intent Classification (Gemini 2.5 Flash)
+        ↓
+┌────────────────────────────────────┐
+│  realizar_pedido   →  Order Flow   │
+│  catalogo_completo →  Catalog      │
+│  productos_especificos → Stock     │
+│  conversacion      →  AI Chat      │
+│  peticion_fallada  →  Clarify      │
+└────────────────────────────────────┘
+        ↓
+CRM Check (existing customer or create new in Odoo)
+        ↓
+Live Inventory Check (Odoo)
+        ↓
+Fuzzy Product Matching (custom algorithm)
+        ↓
+Create Sales Quotation + Order Lines (Odoo)
+        ↓
+Auto Purchase Order if stock insufficient
+        ↓
+Confirmation message to customer (Gemini-generated)
+        ↓
+Telegram alert to sales team
+```
+
+---
+
+## The Tech Stack
+
+| Tool | Purpose |
+| :--- | :--- |
+| **n8n** | Enterprise workflow orchestration and business logic. |
+| **Google Gemini 2.5 Flash** | Intent classification, data extraction, and response generation. |
+| **Odoo ERP** | Central backend for Sales, Inventory, CRM, and Purchase modules. |
+| **Telegram Bot API** | Customer-facing conversational interface and team alerts. |
+
+---
+
+## Key Capabilities In Detail
+
+### 🛒 End-to-End Order Processing
+From a single natural language message, the agent creates a full Sales Quotation in Odoo with all line items, linked to the correct customer record — in under 10 seconds.
+
+### 📦 Autonomous Stock Replenishment
+When a customer orders more units than available, the agent doesn't fail — it automatically raises a Purchase Order to the preferred supplier for the exact deficit quantity, then completes the sale normally.
+
+### 🔍 Fuzzy Product Matching
+A custom multi-pass similarity algorithm (Levenshtein distance + length normalization + keyword weighting) maps colloquial product descriptions to exact Odoo SKUs — no hardcoded synonyms, scales with any catalog.
+
+### 🧠 Conversational Memory
+Each customer session maintains its own isolated memory context, identified by Telegram Chat ID — so simultaneous conversations never interfere with each other.
+
+### 📣 Dynamic AI Responses
+Every customer-facing message is generated by Gemini based on the actual outcome of the operation — personalized, context-aware, and never templated.
+
+---
+
+## Implementation & Consulting
+
+Looking to deploy a conversational sales agent for your business? I specialize in building custom AI-driven workflows that connect your customers directly with your ERP — fully automated, from first message to fulfilled order.
+
+**What I offer:**
+
+* **End-to-End Setup:** Full deployment of the n8n + Gemini + Odoo + Telegram ecosystem tailored to your catalog and processes.
+* **Custom Intent Engineering:** AI prompts and classification logic designed around your specific product lines and business rules.
+* **Fuzzy Matching Tuning:** Algorithm calibration for your specific product naming conventions and customer vocabulary.
+* **CRM & ERP Integration:** Custom field mapping, duplicate detection, and customer lifecycle management in Odoo.
+* **Ongoing Optimization:** Continuous workflow monitoring, edge case handling, and performance tuning.
+
+📩 **Contact me:** [younesbadadi@icloud.com](mailto:younesbadadi@icloud.com)
+🔗 **LinkedIn:** [Younes El Badadi](https://www.linkedin.com/in/younes-el-badadi-1a0673355/)
+
+---
+
+*Developed with ❤️ to help businesses scale through intelligent automation.*
